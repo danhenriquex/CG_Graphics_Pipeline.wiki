@@ -11,7 +11,7 @@ O processo do Pipeline gráfico envolve várias matrizes, por isso faremos uma b
 
 Neste projeto, iremos implementar o pipeline gráfico usando a linguagem de programação C/C++ e utilizaremos o OpenGL. Com o OpenGL utilizaremos uma biblioteca matemática chamada GLM que facilitará o uso das matrizes e tornará mais fácil as operações entre elas.
 
-# Espaço Homogêneas 
+# Espaço Homogêneo
 
 Primeiramente, introduziremos o conceito das coordenadas homogêneas, a translação no espaço 3D (x, y, z) por ser uma transformação afim ela não pode ser representada por uma matriz por isso precisaremos do espaço homogêneo. O espaço homogêneo nos permite fazer um cisalhamento no 4D (x, y, z, w) interseccionando a quarta coordenada  (w = 1) e obter nosso objeto 3D transladado. Todas as matrizes que utilizaremos podem ser escritas no espaço homogêneo permitindo a combinação de todas elas. 
 
@@ -93,11 +93,11 @@ A matriz view conterá a transposta dos vetores da base do espaço da câmera e 
 
 ![](https://i.imgur.com/YZoF0FG.png)
 
-Figura 11 - Definindo a matriz transposta dos vetores da base.
+        Figura 11 - Definindo a matriz transposta dos vetores da base.
 
 ![](https://i.imgur.com/Sr0Hgvn.png)
 
-Figura 12 - Definindo a matriz de translação.
+        Figura 12 - Definindo a matriz de translação.
 
 A implementação da matriz será da seguinte forma.
 
@@ -111,7 +111,7 @@ Nesta etapa, utilizaremos a matriz de projeção para passagem do espaço da câ
 
 ![](https://i.imgur.com/VrxlDfd.png)
 
- Figura 12 - Projeção paralela e perspectiva, respectivamente.
+    Figura 12 - Projeção paralela e perspectiva, respectivamente.
 
 **Matriz de Projeção**
 
@@ -119,7 +119,7 @@ Definindo a matriz de projeção para causar a distorção perspectiva nos vért
 
 ![](https://i.imgur.com/lhrhFvs.png)
 
-Figura 13 - Implementação da matriz de projeção.
+     Figura 13 - Implementação da matriz de projeção.
 
 Obtendo a matriz model view projection.
 
@@ -129,19 +129,19 @@ Agora que obtemos a matriz basta aplicar a transformação nos vértices do obje
 
 ![](https://i.imgur.com/IGuOCO8.png)
 
-Figura 14 - Transformando os vértices do objeto.
+       Figura 14 - Transformando os vértices do objeto.
 
 ![](https://i.imgur.com/IpiNFi4.png)
 
-Figura 15 - Dividindo as coordenadas dos vértices.
+       Figura 15 - Dividindo as coordenadas dos vértices.
 
-Espaço Canônico -> Espaço de Tela
+**Espaço Canônico -> Espaço de Tela**
 
 Uma vez no espaço canônico transformaremos os pontos do espaço canônico para o espaço de tela, utilizaremos a matriz View Port para ir para o espaço de tela.
 
-![](https://i.imgur.com/g7gOdSJ.png)
+![](https://i.imgur.com/OdjkRQZ.png)
 
- Figura 16 - Processo do espaço canônico para ir ao espaço de tela.
+       Figura 16 - Processo do espaço canônico para ir ao espaço de tela.
 
 **Matriz ViewPort**
 
@@ -149,9 +149,17 @@ Construindo a matriz ViewPort
 
 ![](https://i.imgur.com/mE4KOjF.png)
 
-Figura 17 - Matriz ViewPort.
+        Figura 17 - Matriz ViewPort.
 
-Com a matriz definida aplicaremos a matriz sobre os vértices e os levaremos para o espaço de tela.
+Com a matriz definida podemos aplicar a matriz sobre os vértices e rasterizar as arestas na tela.
+
+![](https://i.imgur.com/G4SF4WE.png)
+
+        Figura 18 - Aplicando a matriz ViewPort nos vértices, definindo os pontos a serem ligados e rasterizando as arestas.
+
+![](https://i.imgur.com/DkpOMzO.png)
+  
+        Figura 19 - Resultado obtido.
 
 Conclusão
 
