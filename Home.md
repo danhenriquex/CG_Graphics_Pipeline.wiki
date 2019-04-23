@@ -73,15 +73,15 @@ A matriz model conterá a matriz identidade, sua implementação ficará da segu
 
 **Espaço do Universo -> Espaço da Câmera**
 
-Neste processo teremos dois sistemas de coordenadas o do universo e o da câmera. No sistema de coordenada da câmera será preciso definir suas informações sendo elas o UP, que seria a coordenada y, a direção que no caso é a coordenada z negativa e para onde a câmera está olhando que seria a origem. E temos que definir uma base ortonormal. Com isso definido utilizaremos a Matriz View para levarmos o objeto para o espaço da câmera.
+Neste processo teremos dois sistemas de coordenadas o do universo e o da câmera. Teremos que definir as informações da câmera sendo elas o UP (coordenada Y), a direção (coordenada z negativa) e para onde a câmera está olhando que seria a origem. E temos que definir uma base ortonormal. Com isso definido utilizaremos a Matriz View para levarmos o objeto para o espaço da câmera.
 
-![](https://i.imgur.com/9htGnfj.png)
+![](https://i.imgur.com/2o7ydwO.png)
 
     Figura 8 - Espaço do Universo para o Espaço da Câmera.
 
 ![](https://i.imgur.com/GNr45To.png)
     
-    Figura 9 - Informações sobre a câmera.
+    Figura 9 - Definindo as informações sobre a câmera.
 
 ![](https://i.imgur.com/Gj0hfOy.png)
 
@@ -155,15 +155,16 @@ Com a matriz definida podemos aplicar a matriz sobre os vértices e rasterizar a
 
 ![](https://i.imgur.com/G4SF4WE.png)
 
-        Figura 18 - Aplicando a matriz ViewPort nos vértices, definindo os pontos a serem ligados e rasterizando as arestas.
+        Figura 18 - Aplicando a matriz ViewPort nos vértices, 
+definindo os pontos a serem ligados e rasterizando as arestas.
 
 ![](https://i.imgur.com/DkpOMzO.png)
   
         Figura 19 - Resultado obtido.
 
-Conclusão
+**Conclusão**
 
-Consideremos positivo o trabalho
+Consideremos positivo o trabalho pois o algoritmo implementado correspondeu a proposta do trabalho. Tivemos dificuldades em definir...
 
 
 
